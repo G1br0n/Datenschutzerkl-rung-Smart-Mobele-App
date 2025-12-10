@@ -1,0 +1,1 @@
+# Datenschutzerkl-rung-Smart-Mobele-App
